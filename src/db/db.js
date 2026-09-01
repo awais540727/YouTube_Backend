@@ -4,7 +4,7 @@ import {DB_NAME} from "../constants.js"
 const connectDB = async () => {
     try {
         const connectionInstence = await mongoose.connect(`${process.env.MONGOOSE_URL}/${DB_NAME}`)
-        console.log(`\n CONNECTED TO mongoDB!! HOST : ${connectionInstence.connection.host}`)
+        console.log(`\nCONNECTED TO mongoDB!! HOST : ${connectionInstence.connection.host}`)
         
     } catch (error) {
         console.log("MONGOOSE Connection ERROR", error)

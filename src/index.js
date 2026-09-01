@@ -2,11 +2,9 @@ import express from "express";
 import dotenv from "dotenv";
 import dns from "dns";
 import connectDB from "./db/DB.js"
-
+import { app } from "./app.js";
 // DNS Change
 dns.setServers(["1.1.1.1", "8.8.8.8"])
-
-const app = express()
 
 
 dotenv.config()
